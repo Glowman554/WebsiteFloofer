@@ -1,0 +1,6 @@
+{
+  "entrypoint": "de.toxicfox.website.floofer.Entrypoint",
+  "name": "Website floofer",
+  "author": "toxicfox",
+  "version": "1.0.0"
+}
